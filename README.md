@@ -1,5 +1,7 @@
 # YouTube Shorts Blocker
 
+<img width="288" height="424" alt="image" src="https://github.com/user-attachments/assets/0d9f972e-7d63-4adc-96b6-9bc51c5b6db3" />
+
 A browser extension that hides YouTube Shorts from your feed. Works with Chrome, Arc, Brave, Edge, and other Chromium-based browsers.
 
 ## Features
