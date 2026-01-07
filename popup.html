@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube Shorts Blocker</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Shorts Blocker</h1>
+      <label class="toggle main-toggle">
+        <input type="checkbox" id="enabled">
+        <span class="slider"></span>
+      </label>
+    </header>
+
+    <div class="settings" id="settings">
+      <label class="setting-item">
+        <span>Главная страница</span>
+        <input type="checkbox" id="hideHome">
+      </label>
+
+      <label class="setting-item">
+        <span>Боковое меню</span>
+        <input type="checkbox" id="hideSidebar">
+      </label>
+
+      <label class="setting-item">
+        <span>Результаты поиска</span>
+        <input type="checkbox" id="hideSearch">
+      </label>
+
+      <label class="setting-item">
+        <span>Рекомендации</span>
+        <input type="checkbox" id="hideRecommendations">
+      </label>
+
+      <label class="setting-item">
+        <span>Подписки</span>
+        <input type="checkbox" id="hideSubscriptions">
+      </label>
+
+      <label class="setting-item">
+        <span>Вкладки каналов</span>
+        <input type="checkbox" id="hideTabs">
+      </label>
+    </div>
+
+    <footer>
+      <p class="status" id="status">Shorts скрыты</p>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

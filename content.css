@@ -1,0 +1,64 @@
+/* YouTube Shorts Blocker - Content Styles */
+
+/* === ГЛАВНАЯ СТРАНИЦА === */
+/* Полка Shorts на главной */
+body.ysb-hide-home ytd-rich-section-renderer:has(ytd-rich-shelf-renderer[is-shorts]) {
+  display: none !important;
+}
+
+body.ysb-hide-home ytd-reel-shelf-renderer {
+  display: none !important;
+}
+
+/* === БОКОВОЕ МЕНЮ === */
+/* Shorts в основном боковом меню */
+body.ysb-hide-sidebar ytd-guide-entry-renderer:has(a[title="Shorts"]) {
+  display: none !important;
+}
+
+/* Shorts в мини-меню слева */
+body.ysb-hide-sidebar ytd-mini-guide-entry-renderer:has(a[title="Shorts"]) {
+  display: none !important;
+}
+
+/* === ПОИСК === */
+/* Shorts в результатах поиска */
+body.ysb-hide-search ytd-reel-shelf-renderer {
+  display: none !important;
+}
+
+/* Shorts-видео в результатах поиска */
+body.ysb-hide-search ytd-video-renderer:has(a[href*="/shorts/"]) {
+  display: none !important;
+}
+
+/* === РЕКОМЕНДАЦИИ === */
+/* Shorts в рекомендациях справа при просмотре видео */
+body.ysb-hide-recommendations ytd-compact-video-renderer:has(a[href*="/shorts/"]) {
+  display: none !important;
+}
+
+/* Shorts в рекомендованных секциях */
+body.ysb-hide-recommendations ytd-rich-item-renderer:has(a[href*="/shorts/"]) {
+  display: none !important;
+}
+
+/* === ВКЛАДКА ПОДПИСКИ === */
+/* Shorts во вкладке подписок */
+body.ysb-hide-subscriptions ytd-rich-item-renderer:has(a[href*="/shorts/"]) {
+  display: none !important;
+}
+
+body.ysb-hide-subscriptions ytd-grid-video-renderer:has(a[href*="/shorts/"]) {
+  display: none !important;
+}
+
+/* === НАВИГАЦИОННЫЕ ТАБЫ === */
+/* Таб Shorts на странице канала */
+body.ysb-hide-tabs yt-tab-shape[tab-title="Shorts"] {
+  display: none !important;
+}
+
+body.ysb-hide-tabs tp-yt-paper-tab:has([title="Shorts"]) {
+  display: none !important;
+}
